@@ -1,0 +1,21 @@
+.badge {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* ONLINE → xanh */
+.online {
+  background-color: green;
+}
+
+.offline {
+  background-color: gray;
+}
+
+.busy {
+  background-color: red;
+}
